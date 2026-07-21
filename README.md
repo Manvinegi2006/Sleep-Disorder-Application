@@ -52,7 +52,4 @@ The model was evaluated using::
 - model evaluation
 - prediction of sleep disorder (Insomnia, Sleep Apnea, Normal)
 
-## Project Screenshots
-- correlation_heatmap
-- confusion matrix
-- smote balance data
+
